@@ -15,4 +15,5 @@ Now, go to the Window's search bar and search for the phrase `Edit the system en
 Click on `Environment Variables...`, click on `Path` or `PATH` in `User variables for <username>` where `<username>` is the laptop account's name<br>
 After that, click on `Edit...` and select `New`. Then, paste in the path you just copied and press enter<br>
 After that, just press `OK` on every window to close them all<br><br>
-The steps I just showed you allows you to run the prefix `fluke` in Command Prompt and Windows Powershell
+The steps I just showed you allows you to run the prefix `fluke` in Command Prompt and Windows Powershell<br>
+Now, let's test out some [commands in Fluke](https://github.com/Fluentix-dev/fluke/wiki/Commands)
